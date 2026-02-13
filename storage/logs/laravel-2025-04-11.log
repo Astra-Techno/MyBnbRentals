@@ -1,0 +1,4 @@
+[2025-04-11 13:30:21] local.ERROR: Allowed memory size of 134217728 bytes exhausted (tried to allocate 24576 bytes) {"userId":8,"exception":"[object] (Symfony\\Component\\ErrorHandler\\Error\\FatalError(code: 0): Allowed memory size of 134217728 bytes exhausted (tried to allocate 24576 bytes) at /home/elementscuisine/public_html/bnbrentals/vendor/intervention/image/src/Intervention/Image/Gd/Decoder.php:154)
+[stacktrace]
+#0 {main}
+"} 
